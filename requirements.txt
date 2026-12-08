@@ -8,7 +8,7 @@ aiodns==4.0.4
     # via jupyterhub
 aiohappyeyeballs==2.7.1
     # via aiohttp
-aiohttp==3.14.3
+aiohttp==3.14.4
     # via jupyterhub
 aiosignal==1.4.0
     # via aiohttp
@@ -976,7 +976,7 @@ xyzservices==2025.4.0
     #   bokeh
     #   folium
     #   ipyleaflet
-yarl==1.24.5
+yarl==1.25.1
     # via aiohttp
 zipp==3.21.0
     # via importlib-metadata
